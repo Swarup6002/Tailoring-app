@@ -1,0 +1,71 @@
+/* src/components/measurement/BodyMeasurement.css */
+.measurement-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.camera-section {
+  position: relative;
+  margin: 20px 0;
+}
+
+.camera-feed,
+.measurement-canvas {
+  width: 100%;
+  max-width: 640px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.measurement-canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+}
+
+.controls {
+  display: flex;
+  gap: 15px;
+  margin: 20px 0;
+  flex-wrap: wrap;
+}
+
+.measurements-result {
+  background: white;
+  padding: 25px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-top: 20px;
+}
+
+.measurements-result h3 {
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.measurements-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+}
+
+.measurement-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background-color: #f8f9fa;
+  border-radius: 8px;
+  border-left: 4px solid #007bff;
+}
+
+.measurement-item span {
+  color: #666;
+}
+
+.measurement-item strong {
+  color: #333;
+  font-size: 18px;
+}
